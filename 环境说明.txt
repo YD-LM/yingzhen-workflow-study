@@ -1,0 +1,9 @@
+测试包指定的 krea2_turbo_fp8_scaled.safetensors 与 krea2_raw_fp8_scaled.safetensors 均未在本机找到。
+本轮为完成异机可运行性测试，自主把运行副本的 UNETLoader 改为本机已有且可运行的 krea2_turbo_nvfp4.safetensors。
+这是量化版本替换，因此本轮四张图只能代表 Turbo NVFP4 适配结果，不能视为测试包指定 Turbo FP8 的严格复现。RAW FP8 未测试。
+Qwen3-VL 使用 qwen3vl_4b_fp8_scaled.safetensors，VAE 使用 qwen_image_vae.safetensors，均按测试包原设置运行。
+原始 API JSON、编辑器工作流、提示词库和网页源码均未修改。
+ComfyUI 版本 0.42.1，启动参数包含 --lowvram。
+GPU 为 NVIDIA GeForce RTX 4070 Laptop GPU，显存总量约 8188 MiB。
+显存峰值为约每秒一次 nvidia-smi 轮询得到的整卡观测峰值，不等同于纯模型占用或精确瞬时峰值。
+ComfyUI /object_info 中未发现 K2EditorialBuilder，白垩光提示词覆盖功能未测试。

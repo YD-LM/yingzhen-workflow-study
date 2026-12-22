@@ -1,0 +1,116 @@
+{
+  "runId": "20261216-155602-601bb",
+  "modelLabel": "Turbo-NVFP4",
+  "modelMapping": {
+    "packageExpected": "krea2_turbo_fp8_scaled.safetensors",
+    "actualUNET": "krea2_turbo_nvfp4.safetensors",
+    "reason": "本机缺少测试包指定的 Turbo FP8。本轮为完成异机可运行性测试，自主将运行副本的 UNETLoader 改为本机已有的 Krea 2 Turbo NVFP4。该替换改变了量化版本，因此本轮结果不能视为测试包指定 Turbo FP8 的严格复现。原始工作流与提示词未修改。"
+  },
+  "seed": 20391214,
+  "server": {
+    "system": {
+      "os": "win32",
+      "comfyui_version": "0.42.1",
+      "python_version": "3.13.12 (main, Feb 12 2026, 00:38:53) [MSC v.1944 64 bit (AMD64)]",
+      "pytorch_version": "2.12.1+cu130",
+      "embedded_python": false
+    },
+    "devices": [
+      {
+        "name": "cuda:0 NVIDIA GeForce RTX 4070 Laptop GPU : cudaMallocAsync",
+        "type": "cuda",
+        "index": 0,
+        "vram_total": 8585216000,
+        "vram_free": 3987152446,
+        "torch_vram_total": 33554432,
+        "torch_vram_free": 21438014
+      }
+    ]
+  },
+  "cases": [
+    {
+      "key": "01",
+      "name": "棱镜流光",
+      "check": "近侧眼睛是否完整？一块棱镜能否看出厚度，指腹与折射的位置是否自然？彩边是否集中在一小段玻璃上？",
+      "status": "已出图",
+      "promptId": "b888816e-181a-4d4c-aa05-6f67c4c9a154",
+      "width": 2048,
+      "height": 1152,
+      "steps": 8,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1,
+      "seconds": 90.913,
+      "gpuPeakMiBObserved": 7251,
+      "gpuSamples": 82,
+      "sha256": "388682be969f6e395fddd6586222c98e3716262abf50018f216570373e4928fe",
+      "promptFile": "01.txt",
+      "actualApiFile": "01-actual-api.json",
+      "referenceFile": "ref-01.jpg"
+    },
+    {
+      "key": "03",
+      "name": "放映余晖",
+      "check": "侧脸能否确实枕在前臂上？暗处眼神能否读清？亮黑袖子与红绒能否一眼分开？",
+      "status": "已出图",
+      "promptId": "952ccb46-ac9e-4576-8b14-7ee148accc3d",
+      "width": 2048,
+      "height": 1152,
+      "steps": 8,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1,
+      "seconds": 89.13,
+      "gpuPeakMiBObserved": 7533,
+      "gpuSamples": 81,
+      "sha256": "b563a874bf18999b77e9a6d546f20a11f0357ce4b6ecab2a07b726b0796da0b0",
+      "promptFile": "03.txt",
+      "actualApiFile": "03-actual-api.json",
+      "referenceFile": "ref-03.jpg"
+    },
+    {
+      "key": "05A",
+      "name": "晴窗剪影 · 概括反光",
+      "check": "先看双眼是否清楚，再看镜框投影与大块掌影。记录最抢眼的反光落在哪里。",
+      "status": "已出图",
+      "promptId": "e87c02de-a3c2-481b-8683-67461e51dfca",
+      "width": 1152,
+      "height": 2048,
+      "steps": 8,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1,
+      "seconds": 90.198,
+      "gpuPeakMiBObserved": 7149,
+      "gpuSamples": 82,
+      "sha256": "d17df6a0c5408a1ea672901c5dbb647ae6af8016d218d2bf5a30b23c285d6168",
+      "promptFile": "05A.txt",
+      "actualApiFile": "05A-actual-api.json",
+      "referenceFile": "ref-05.jpg"
+    },
+    {
+      "key": "05B",
+      "name": "晴窗剪影 · 边角反光",
+      "check": "与 A 同种子，只改一处镜片反光。两只瞳孔是否清楚？镜框、掌影和指缝亮线能否分辨？",
+      "status": "已出图",
+      "promptId": "95f35b31-86bb-45e1-9907-eaa19ef6b36c",
+      "width": 1152,
+      "height": 2048,
+      "steps": 8,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1,
+      "seconds": 88.367,
+      "gpuPeakMiBObserved": 7317,
+      "gpuSamples": 80,
+      "sha256": "f757e0828f37bf4c68997d9e3713c83b5a90594ee628bf31c92f6e610181a067",
+      "promptFile": "05B.txt",
+      "actualApiFile": "05B-actual-api.json",
+      "referenceFile": "ref-05.jpg"
+    }
+  ]
+}
