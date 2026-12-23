@@ -45,9 +45,9 @@
       "gpuPeakMiBObserved": 7251,
       "gpuSamples": 82,
       "sha256": "388682be969f6e395fddd6586222c98e3716262abf50018f216570373e4928fe",
-      "promptFile": "01.txt",
-      "actualApiFile": "01-actual-api.json",
-      "referenceFile": "ref-01.jpg"
+      "promptFile": "prompts/01.txt",
+      "actualApiFile": "workflows/01-actual-api.json",
+      "referenceFile": "references/ref-01.jpg"
     },
     {
       "key": "03",
@@ -66,9 +66,9 @@
       "gpuPeakMiBObserved": 7533,
       "gpuSamples": 81,
       "sha256": "b563a874bf18999b77e9a6d546f20a11f0357ce4b6ecab2a07b726b0796da0b0",
-      "promptFile": "03.txt",
-      "actualApiFile": "03-actual-api.json",
-      "referenceFile": "ref-03.jpg"
+      "promptFile": "prompts/03.txt",
+      "actualApiFile": "workflows/03-actual-api.json",
+      "referenceFile": "references/ref-03.jpg"
     },
     {
       "key": "05A",
@@ -87,9 +87,9 @@
       "gpuPeakMiBObserved": 7149,
       "gpuSamples": 82,
       "sha256": "d17df6a0c5408a1ea672901c5dbb647ae6af8016d218d2bf5a30b23c285d6168",
-      "promptFile": "05A.txt",
-      "actualApiFile": "05A-actual-api.json",
-      "referenceFile": "ref-05.jpg"
+      "promptFile": "prompts/05A.txt",
+      "actualApiFile": "workflows/05A-actual-api.json",
+      "referenceFile": "references/ref-05.jpg"
     },
     {
       "key": "05B",
@@ -108,9 +108,9 @@
       "gpuPeakMiBObserved": 7317,
       "gpuSamples": 80,
       "sha256": "f757e0828f37bf4c68997d9e3713c83b5a90594ee628bf31c92f6e610181a067",
-      "promptFile": "05B.txt",
-      "actualApiFile": "05B-actual-api.json",
-      "referenceFile": "ref-05.jpg"
+      "promptFile": "prompts/05B.txt",
+      "actualApiFile": "workflows/05B-actual-api.json",
+      "referenceFile": "references/ref-05.jpg"
     }
   ]
 }
